@@ -1,6 +1,6 @@
 cask "open-scansnap" do
-  version "0.1.3"
-  sha256 "1bba3bbce796a881a728d335974a22fc54792fb5f157bd3e55af16199e34a968"
+  version "0.1.4"
+  sha256 "104eabdef08da83d1d619c7597fc90e3d2d7ae334364694b14677245e8a68a82"
 
   url "https://github.com/thomergil/open-scansnap/releases/download/v#{version}/OpenScanSnap-#{version}.dmg"
   name "Open ScanSnap"
