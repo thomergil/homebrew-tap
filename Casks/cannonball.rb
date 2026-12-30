@@ -1,6 +1,6 @@
 cask "cannonball" do
-  version "0.1.7"
-  sha256 "b6e80c66162895cd01e06aec20436524f2cfd5924540747cd9a27c3b3e95cc3c"
+  version "0.1.8"
+  sha256 "65be2e9a35d4e669b4b46cdf844f3d303f90c4d3a6590f2c986f2c6297f5f00e"
 
   url "https://github.com/thomergil/cannonball/releases/download/v#{version}/Cannonball-#{version}.dmg"
   name "Cannonball"
